@@ -57,8 +57,9 @@ For example prompts, refer to prompts.md
 ### **Example Usage**
 When `main.py` is ran, the graph would be run and the user will be prompted to navigate to their desired use case.
 
-Here is the Publication on;
-- [ReadyTensor](https://app.readytensor.ai/publications/the-agentic-research-abstract-generator-and-web-content-summariser-agent-with-langraph-gYeyu875mKsB)
+Here is the Publication;
+<!-- - [ReadyTensor](https://app.readytensor.ai/publications/the-agentic-research-abstract-generator-and-web-content-summariser-agent-with-langraph-gYeyu875mKsB) -->
+- [Article Write-up](blog/The_Agentic_Research_Abstract_Generator_and_Web_Content_Summariser_Agent_With_LangGraph.md)
 
 ### **Issues faced**:
 - Trying to tie everything together using LangGraph and make it modular. I believe it could be easily done better using Crew.ai which is dedicated to agents orchestration. (which should be explored)
